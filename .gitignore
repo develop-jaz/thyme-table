@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.next/
+.vite/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and temporary files
+.vscode/
+.idea/
+*.log
+*.zip
+
+# Development tool metadata
+.bolt/
+*.tsbuildinfo
+
+# Generated research outputs
+backend/probe_out/
+backend/probe_results.json

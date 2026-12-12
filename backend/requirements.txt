@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+numpy>=1.26
+scipy>=1.13
+google-genai>=1.30,<2
+requests>=2.32
+python-dotenv>=1.0
+
+tavily-python>=0.5,<1

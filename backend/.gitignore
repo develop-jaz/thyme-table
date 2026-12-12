@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+
+.thyme-cache.sqlite*
+
+.thyme-research-cache.sqlite*
+probe_out/
